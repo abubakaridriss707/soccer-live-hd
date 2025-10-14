@@ -1,0 +1,71 @@
+fieldset{
+    background-color: rgb(0, 0, 0);
+    color: white;
+    border: 2px solid red;
+    border-radius: 12px;
+    padding: 10px;
+    margin: 20px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+legend{
+    font-size: 24px;
+    font-weight: bold;
+    padding: 5px 10px;
+    border: 2px solid red;
+    border-radius: 8px;
+    background-color: black;
+    color: white;
+}
+summary{
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+}
+img{
+    display: block;
+    margin: 20px auto;
+    border: 5px solid red;
+    border-radius: 15px;
+}
+h4{
+    color: red;
+    font-size: larger;
+    font-family: Arial, sans-serif;
+    color: black;
+    text-align: center;
+}
+a.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    color: white;
+    background-color: red;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    margin: 5px;
+}
+h5{
+    color: red;
+    font-size: 50px;
+    font-family: Arial, sans-serif;
+    color: black;
+    text-align: center;
+}
+footer{
+    background-color: black;
+    color: white;
+    border:  5px solid red;
+    border-radius: 20px;
+    text-align: center;
+    padding: 10px;
+    width: 100%
+}
+body{
+    background-color: rgb(255, 255, 255);
+}
+footer li ul a:hover{
+    background-color: red;
+    color: white;
+}
